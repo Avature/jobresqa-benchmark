@@ -1,0 +1,290 @@
+{
+  "[ADDRESS]": {
+    "es": "[DIRECCIÓN]",
+    "it": "[INDIRIZZO]",
+    "de": "[ADRESSE]",
+    "zh": "[地址]"
+  },
+  "[AIR_FORCE_BASE]": {
+    "es": "[BASE_AÉREA]",
+    "it": "[BASE_AERONAUTICA]",
+    "de": "[LUFTWAFFENSTÜTZPUNKT]",
+    "zh": "[空军基地]"
+  },
+  "[APARTMENT]": {
+    "es": "[APARTAMENTO]",
+    "it": "[APPARTAMENTO]",
+    "de": "[WOHNUNG]",
+    "zh": "[公寓]"
+  },
+  "[AWARD]": {
+    "es": "[PREMIO]",
+    "it": "[PREMIO]",
+    "de": "[AUSZEICHNUNG]",
+    "zh": "[奖项]"
+  },
+  "[BIRTHDATE]": {
+    "es": "[FECHA_NACIMIENTO]",
+    "it": "[DATA_NASCITA]",
+    "de": "[GEBURTSDATUM]",
+    "zh": "[出生日期]"
+  },
+  "[BIRTHPLACE]": {
+    "es": "[LUGAR_NACIMIENTO]",
+    "it": "[LUOGO_NASCITA]",
+    "de": "[GEBURTSORT]",
+    "zh": "[出生地]"
+  },
+  "[CERTIFICATION]": {
+    "es": "[CERTIFICACIÓN]",
+    "it": "[CERTIFICAZIONE]",
+    "de": "[ZERTIFIZIERUNG]",
+    "zh": "[认证]"
+  },
+  "[CITY]": {
+    "es": "[CIUDAD]",
+    "it": "[CITTÀ]",
+    "de": "[STADT]",
+    "zh": "[城市]"
+  },
+  "[CITIES]": {
+    "es": "[CIUDADES]",
+    "it": "[CITTÀ]",
+    "de": "[STÄDTE]",
+    "zh": "[各城市]"
+  },
+  "[CLIENT]": {
+    "es": "[CLIENTE]",
+    "it": "[CLIENTE]",
+    "de": "[KUNDE]",
+    "zh": "[客户]"
+  },
+  "[CLIENTS]": {
+    "es": "[CLIENTES]",
+    "it": "[CLIENTI]",
+    "de": "[KUNDEN]",
+    "zh": "[各客户]"
+  },
+  "[COLLEGE]": {
+    "es": "[COLEGIO]",
+    "it": "[COLLEGIO]",
+    "de": "[HOCHSCHULE]",
+    "zh": "[学院]"
+  },
+  "[COMPANY]": {
+    "es": "[EMPRESA]",
+    "it": "[AZIENDA]",
+    "de": "[UNTERNEHMEN]",
+    "zh": "[公司]"
+  },
+  "[COMPANY_WEBSITE]": {
+    "es": "[SITIO_WEB_EMPRESA]",
+    "it": "[SITO_WEB_AZIENDA]",
+    "de": "[FIRMEN_WEBSITE]",
+    "zh": "[公司网站]"
+  },
+  "[COUNTRIES]": {
+    "es": "[PAÍSES]",
+    "it": "[PAESI]",
+    "de": "[LÄNDER]",
+    "zh": "[各国]"
+  },
+  "[COUNTRY]": {
+    "es": "[PAÍS]",
+    "it": "[PAESE]",
+    "de": "[LAND]",
+    "zh": "[国家]"
+  },
+  "[DATE]": {
+    "es": "[FECHA]",
+    "it": "[DATA]",
+    "de": "[DATUM]",
+    "zh": "[日期]"
+  },
+  "[DEADLINE]": {
+    "es": "[FECHA_LÍMITE]",
+    "it": "[SCADENZA]",
+    "de": "[FRIST]",
+    "zh": "[截止日期]"
+  },
+  "[DETAILS]": {
+    "es": "[DETALLES]",
+    "it": "[DETTAGLI]",
+    "de": "[DETAILS]",
+    "zh": "[详情]"
+  },
+  "[EMAIL]": {
+    "es": "[EMAIL]",
+    "it": "[EMAIL]",
+    "de": "[EMAIL]",
+    "zh": "[邮箱]"
+  },
+  "[GITHUB_URL]": {
+    "es": "[URL_DE_GITHUB]",
+    "it": "[URL_GITHUB]",
+    "de": "[GITHUB_URL]",
+    "zh": "[GITHUB_链接]"
+  },
+  "[INDUSTRY]": {
+    "es": "[INDUSTRIA]",
+    "it": "[SETTORE]",
+    "de": "[BRANCHE]",
+    "zh": "[行业]"
+  },
+  "[INSTITUTION]": {
+    "es": "[INSTITUCIÓN]",
+    "it": "[ISTITUZIONE]",
+    "de": "[INSTITUTION]",
+    "zh": "[机构]"
+  },
+  "[JOB_DESCRIPTION]": {
+    "es": "[DESCRIPCIÓN_TRABAJO]",
+    "it": "[DESCRIZIONE_LAVORO]",
+    "de": "[STELLENBESCHREIBUNG]",
+    "zh": "[工作描述]"
+  },
+  "[LASTNAME]": {
+    "es": "[APELLIDO]",
+    "it": "[COGNOME]",
+    "de": "[NACHNAME]",
+    "zh": "[姓氏]"
+  },
+  "[LICENSE]": {
+    "es": "[LICENCIA]",
+    "it": "[LICENZA]",
+    "de": "[LIZENZ]",
+    "zh": "[许可证]"
+  },
+  "[LINKEDIN_PROFILE]": {
+    "es": "[PERFIL_LINKEDIN]",
+    "it": "[PROFILO_LINKEDIN]",
+    "de": "[LINKEDIN_PROFIL]",
+    "zh": "[LINKEDIN_档案]"
+  },
+  "[LOCATIONS]": {
+    "es": "[UBICACIONES]",
+    "it": "[UBICAZIONI]",
+    "de": "[STANDORTE]",
+    "zh": "[各地]"
+  },
+  "[LOCATION]": {
+    "es": "[UBICACIÓN]",
+    "it": "[UBICAZIONE]",
+    "de": "[STANDORT]",
+    "zh": "[位置]"
+  },
+  "[MARITAL_STATUS]": {
+    "es": "[ESTADO_CIVIL]",
+    "it": "[STATO_CIVILE]",
+    "de": "[FAMILIENSTAND]",
+    "zh": "[婚姻状况]"
+  },
+  "[NAME]": {
+    "es": "[NOMBRE]",
+    "it": "[NOME]",
+    "de": "[NAME]",
+    "zh": "[姓名]"
+  },
+  "[NATIONALITY]": {
+    "es": "[NACIONALIDAD]",
+    "it": "[NAZIONALITÀ]",
+    "de": "[STAATSANGEHÖRIGKEIT]",
+    "zh": "[国籍]"
+  },
+  "[ORGANIZATION]": {
+    "es": "[ORGANIZACIÓN]",
+    "it": "[ORGANIZZAZIONE]",
+    "de": "[ORGANISATION]",
+    "zh": "[组织]"
+  },
+  "[PARENT_COMPANY]": {
+    "es": "[EMPRESA_MATRIZ]",
+    "it": "[AZIENDA_MADRE]",
+    "de": "[MUTTERGESELLSCHAFT]",
+    "zh": "[母公司]"
+  },
+  "[PHONE]": {
+    "es": "[TELÉFONO]",
+    "it": "[TELEFONO]",
+    "de": "[TELEFON]",
+    "zh": "[电话]"
+  },
+  "[PLATFORM]": {
+    "es": "[PLATAFORMA]",
+    "it": "[PIATTAFORMA]",
+    "de": "[PLATTFORM]",
+    "zh": "[平台]"
+  },
+  "[POSITION]": {
+    "es": "[POSICIÓN]",
+    "it": "[POSIZIONE]",
+    "de": "[POSITION]",
+    "zh": "[职位]"
+  },
+  "[PRODUCT]": {
+    "es": "[PRODUCTO]",
+    "it": "[PRODOTTO]",
+    "de": "[PRODUKT]",
+    "zh": "[产品]"
+  },
+  "[SCHOOL]": {
+    "es": "[ESCUELA]",
+    "it": "[SCUOLA]",
+    "de": "[SCHULE]",
+    "zh": "[学校]"
+  },
+  "[SECURITY_CLEARANCE_STATUS]": {
+    "es": "[ESTADO_AUTORIZACIÓN_SEGURIDAD]",
+    "it": "[STATO_AUTORIZZAZIONE_SICUREZZA]",
+    "de": "[SICHERHEITSFREIGABE_STATUS]",
+    "zh": "[安全许可状态]"
+  },
+  "[SKYPE_ID]": {
+    "es": "[ID_SKYPE]",
+    "it": "[ID_SKYPE]",
+    "de": "[SKYPE_ID]",
+    "zh": "[SKYPE_账号]"
+  },
+  "[STATE]": {
+    "es": "[ESTADO]",
+    "it": "[STATO]",
+    "de": "[BUNDESLAND]",
+    "zh": "[州]"
+  },
+  "[STATES]": {
+    "es": "[ESTADOS]",
+    "it": "[STATI]",
+    "de": "[BUNDESLÄNDER]",
+    "zh": "[各州]"
+  },
+  "[SUPERVISOR]": {
+    "es": "[SUPERVISOR]",
+    "it": "[SUPERVISORE]",
+    "de": "[VORGESETZTER]",
+    "zh": "[主管]"
+  },
+  "[TEAM]": {
+    "es": "[EQUIPO]",
+    "it": "[SQUADRA]",
+    "de": "[TEAM]",
+    "zh": "[团队]"
+  },
+  "[UNIVERSITY]": {
+    "es": "[UNIVERSIDAD]",
+    "it": "[UNIVERSITÀ]",
+    "de": "[UNIVERSITÄT]",
+    "zh": "[大学]"
+  },
+  "[WORK_STATUS]": {
+    "es": "[ESTADO_LABORAL]",
+    "it": "[STATO_LAVORATIVO]",
+    "de": "[ARBEITSSTATUS]",
+    "zh": "[工作状态]"
+  },
+  "[ZIPCODE]": {
+    "es": "[CÓDIGO_POSTAL]",
+    "it": "[CODICE_POSTALE]",
+    "de": "[POSTLEITZAHL]",
+    "zh": "[邮政编码]"
+  }
+}

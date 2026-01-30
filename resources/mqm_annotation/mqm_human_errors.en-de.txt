@@ -1,0 +1,281 @@
+Example_1:
+English source:       • Emotion Detection Systems have extensive applications. In healthcare, they can analyze emotional responses for therapeutic insights. In customer experience, they provide brands with understanding consumer feedback, enhancing marketing strategies. In entertainment, they enrich user engagement in applications like games and virtual reality.
+German translation:       • Emotions­erkennungssysteme finden umfangreiche Anwendungen. Im Gesundheitswesen können sie emotionale Reaktionen für therapeutische Einsichten analysieren. Im Bereich Kundenerfahrung bieten sie Marken ein tieferes Verständnis für Kundenfeedback und verbessern Marketingstrategien. In der Unterhaltung steigern sie das Nutzerengagement in Anwendungen wie Spielen und virtueller Realität.
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Wrong term - "Marken"
+Minor: No-error
+Neutral: No-error
+
+Example_2:
+English source: - Evaluate and restore functionality of computer hardware systems
+- Maintain accurate records of inventory and part usage
+German translation: - Bewertung und Wiederherstellung der Funktionalität von Computersystemen
+- Führung genauer Aufzeichnungen über Bestände und Teileverwendung
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Wrong term - "Computersystemen"
+Minor: No-error
+Neutral: No-error
+
+Example_3:
+English source: - Spanish (Fluent), French (Conversational)
+German translation: - Spanisch (fließend), Französisch (Grundkenntnisse)
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "Grundkenntnisse"
+Minor: No-error
+Neutral: No-error
+
+Example_4:
+English source: 04/2014 - 05/2014 Fast Food Chain
+Front Line Associate
+- Ensured efficient transaction handling and supported team in meeting service speed goals.
+German translation: 04/2014 - 05/2014 Fast-Food-Kette
+Mitarbeiter an der Front
+- Sicherstellung effizienter Transaktionsabwicklung und Unterstützung des Teams bei der Erreichung von Servicegeschwindigkeitszielen.
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Wrong term - "Mitarbeiter an der Front"
+Minor: No-error
+Neutral: No-error
+
+Example_5:
+English source: Account Manager                                                                           09/2002 - 07/2007
+[COMPANY]                                                                                      [CITY], [COUNTRY]
+   • Directed financial processes, closing periods, and financial reporting
+   • Reconciled transaction records and managed payment processing
+   • Oversaw cash flow optimization practices
+German translation: Account Manager                                                                           09/2002 - 07/2007
+[COMPANY]                                                                                      [CITY], [COUNTRY]
+   • Leitung der Finanzprozesse, Abschlussperioden und Finanzberichterstattung
+   • Abstimmung der Transaktionsaufzeichnungen und Verwaltung der Zahlungsabwicklung
+   • Überwachung der Optimierung des Cashflows
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Wrong term - "Abschlussperioden "
+Minor: No-error
+Neutral: No-error
+
+Example_6:
+English source: Acquainted with procurement processes of SYSTEMS and SOFTWARE solutions.
+Proficient in logistics troubleshooting and procedural refinements.
+Cargo management skills for securing and handling freight.
+German translation: Vertraut mit Beschaffungsprozessen für SYSTEM- und SOFTWARELÖSUNGEN.
+Versiert in Logistik-Fehlerbehebung und Verfahrensoptimierung.
+Fähigkeiten im Frachthandling und -sicherung.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Grammar - "im"
+Neutral: No-error
+
+Example_7:
+English source: Audit Clerk Duties - Familiar
+June 2021
+Identifying errors in fiscal data and optimizing guest room assignments.
+Performance: Familiar
+German translation: Aufgaben im Rechnungsprüfungswesen – Vertraut
+Juni 2021
+Erkennung von Fehlern in fiskalischen Daten und Optimierung der Zimmerzuteilung.
+Leistung: Vertraut
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Terminology/Wrong term - "Vertraut"
+Minor: Terminology/Wrong term - "fiskalischen"
+Neutral: No-error
+
+Example_8:
+English source: Based on the candidate's skills on management techniques, how well-positioned are they to facilitate change management processes?
+German translation: Basierend auf den Fähigkeiten des Kandidaten in Managementtechniken, wie gut sind sie positioniert, um Veränderungsmanagementprozesse zu erleichtern?
+
+MQM annotations:
+Critical: No-error
+Major: Linguistic conventions/Grammar - "sind sie"
+Major: Style/Gender inclusive - "des Kandidaten ... er"
+Minor: Terminology/Wrong term - "positioniert"
+Neutral: No-error
+
+Example_9:
+English source: Based on their Technical Support Volunteer work, how prepared is the candidate for diverse user interactions?
+German translation: Basierend auf ihrer Tätigkeit als technischer Support-Volunteer, wie gut ist der Kandidat auf vielfältige Benutzerinteraktionen vorbereitet?
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "der Kandidat"
+Minor: Linguistic conventions/Grammar - "ihrer"
+Neutral: Terminology/Inconsistent use - "Support-Volunteer"
+
+Example_10:
+English source: Does the degree indicate familiarity with the industry related to the job position?
+German translation: Zeigt der Abschluss Vertrautheit mit der Industrie, die mit der zu besetzenden Stelle verbunden ist?
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Accuracy/Mistranslation - "Industrie, die mit der zu besetzenden Stelle verbunden ist"
+Minor: Terminology/Wrong term - "Industrie"
+Neutral: No-error
+
+Example_11:
+English source: Education
+• International Investment Certification
+• Diploma in Capital Markets
+• Completed CFA Level 1 Examination
+German translation: Ausbildung
+• Internationale Investment-Zertifizierung
+• Diplom in Kapitalmärkten
+• Erfolgreicher Abschluss der CFA Level 1 Prüfung
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Wrong term - "Diplom"
+Minor: Linguistic conventions/Grammar - "CFA Level 1 Prüfung"
+Neutral: No-error
+
+Example_12:
+English source: High School Diploma in General Academics
+[SCHOOL]
+August 1994 to May 1998
+German translation: Abitur in Allgemeinbildenden Wissenschaften
+[SCHOOL]
+August 1994 bis Mai 1998
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Wrong term - "Abitur"
+Minor: No-error
+Neutral: No-error
+
+Example_13:
+English source: Is the candidate's competency in restaurant management systems related to any aspect of the job position?
+German translation: Ist die Kompetenz des Kandidaten in Restaurantmanagementsystemen mit einem Aspekt der Stellenbeschreibung verbunden?
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "des Kandidaten"
+Minor: Linguistic conventions/Grammar - "mit einem Aspekt der Stellenbeschreibung verbunden"
+Neutral: No-error
+
+Example_14:
+English source: Job Title
+Compliance Administrator Coordinator
+German translation: Berufsbezeichnung
+Compliance Administrator Koordinator
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "Compliance Administrator Koordinator"
+Minor: Terminology/Inconsistent use - "Compliance Administrator Koordinator"
+Neutral: No-error
+
+Example_15:
+English source: Since January 2015, the candidate works as a Hospitality Specialist at Mediterranean Bistro on a seasonal basis in [STATE].
+German translation: Seit Januar 2015 arbeitet der Kandidat auf saisonaler Basis als Hospitality Specialist im Mediterranean Bistro in [STATE].
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "(...) der Kandidat (...) Spezialist"
+Minor: No-error
+Neutral: Terminology/Inconsistent use - "Hospitality Specialist"
+
+Example_16:
+English source: Skills
+• Tax Preparation
+• Retail Management
+• Client Relations
+German translation: Fähigkeiten
+• Steuererstellung
+• Einzelhandelsmanagement
+• Kundenbeziehungen
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "Steuererstellung"
+Minor: No-error
+Neutral: No-error
+
+Example_17:
+English source: The applicant describes themselves as "adaptable and quick to learn" with prior experience as a Junior Financial Clerk and supporting leadership roles, suggesting they could apply their extensive experience to a more junior position despite their senior-level background.
+German translation: Der Bewerber beschreibt sich selbst als "anpassungsfähig und lernbereit" mit vorheriger Erfahrung als Junior-Finanzangestellter und unterstützenden Führungsaufgaben, was darauf hindeutet, dass er trotz seines erfahrungsreichen Hintergrunds auf Senior-Level seine umfangreiche Erfahrung in einer eher juniorigen Position einbringen könnte.
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "Der Bewerber (...) Junior-Finanzangestellter  (...) er"
+Minor: Linguistic conventions/Grammar - "auf"
+Minor: Linguistic conventions/Grammar - "Erfahrung in einer eher juniorigen Position"
+Neutral: No-error
+
+Example_18:
+English source: The candidate has experience delivering "high-quality dining experience to patrons" in a restaurant setting, but the resume lacks specific mention of compliance standards knowledge or regulatory familiarity in the food service industry.
+German translation: Der Kandidat hat Erfahrung darin, "hochwertige Gastronomieerlebnisse für Gäste" in einem Restaurantumfeld zu bieten, jedoch fehlt im Lebenslauf eine spezifische Erwähnung von Kenntnissen zu Compliance-Standards oder regulatorischen Anforderungen in der Lebensmittelbranche.
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "Der Kandidat"
+Minor: Terminology/Wrong term - "Lebensmittelbranche"
+Minor: Terminology/Inconsistent use - "hochwertige Gastronomieerlebnisse für Gäste"
+Neutral: No-error
+
+Example_19:
+English source: Though the applicant has project management and quality assurance expertise across various industries, there's no indication of healthcare sector experience or scheduling system implementation that would directly transfer to supporting the workflow integration required in this position.
+German translation: Obwohl der Bewerber über Projektmanagement- und Qualitätssicherungsexpertise in verschiedenen Branchen verfügt, gibt es keinen Hinweis auf Erfahrungen im Gesundheitswesen oder die Implementierung von Planungssystemen, die direkt auf die Unterstützung der für diese Position erforderlichen Workflow-Integration übertragbar wären.
+
+MQM annotations:
+Critical: No-error
+Major: Linguistic conventions/Grammar - "die"
+Major: Style/Gender inclusive - "der Bewerber"
+Minor: No-error
+Neutral: No-error
+
+Example_20:
+English source: txt
+Job Title: Technical Support Specialist
+German translation: Stellenbezeichnung: Technischer Support Spezialist
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "Technischer/-e Support-Spezialist/-in"
+Minor: Linguistic conventions/Punctuation - "Support Spezialist/-in"
+Neutral: No-error
+
+Example_21:
+English source: Volunteer Experience
+• Financial Literary Instructor at Community Outreach Programs
+German translation: Ehrenamtliches Engagement
+• Finanzliteraturtrainer bei gemeinnützigen Outreach-Programmen
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Wrong term - "Finanzliteraturtrainer"
+Minor: No-error
+Neutral: No-error
+
+Example_22:
+English source: What value could the candidate's experience across different service environments bring to home furnishing customer support?
+German translation: Welchen Wert könnte die Erfahrung des Kandidaten in verschiedenen Serviceumgebungen für den Kundensupport im Bereich Heimtextilien bringen?
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Wrong term - "Heimtextilien"
+Major: Style/Gender inclusive - "des Kandidaten"
+Minor: No-error
+Neutral: No-error
+
+Example_23:
+English source: While they have relevant title experience, it's not in healthcare setting which is preferred.
+German translation: Obwohl sie relevante Erfahrung im jeweiligen Tätigkeitsbereich haben, ist diese nicht im Gesundheitswesen, was bevorzugt wird.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Grammar - "sie ... haben"
+Neutral: No-error

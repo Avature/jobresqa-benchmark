@@ -1,0 +1,32 @@
+- Terminology:
+  - Inconsistent use of terminology: The target contains multiple terms used for the same concept.
+  - Wrong term: Use of term that is not what a domain expert would use or creates a conceptual mismatch.
+
+- Accuracy:
+  - Mistranslation: The target content does not accurately represent the source content.
+  - Addition: The target includes content not present in the source, it was translated when it should not have been, or is overly specified.
+  - Omission: The target is missing content present in the source, is not translated when it should have been, or is oversimplified.
+
+- Linguistic conventions:
+  - Grammar: A text string in the translation violates the grammatical rules of the target language.
+  - Punctuation: Punctuation incorrect according to target language conventions.
+  - Spelling: Error occurring when a word is misspelled.
+
+- Style:
+  - Inconsistent style: Style that varies inconsistently throughout the text.
+  - Gender inclusive: Output should include both feminine and masculine forms. When using gendered terms, employ appropriate formatting such as slashes with corresponding grammatical agreements (e.g., "des/der Kandidaten/-in", "el/la candidato/a", "del/la candidato/a") or other target language-specific inclusive conventions
+
+- Locale convention:
+  - Entity format: Format for entities such as numbers, date, time, currency, address, etc. is wrongly rendered.
+
+- Design and markup:
+  - Layout: Errors related to the physical design or presentation of the translation.
+
+- Custom (AI-specific):
+  - Hallucination: Parts of the target content are completely decoupled from the input sentence.
+
+Each error is classified by severity:
+- Critical: Error that renders the content unfit for purpose or poses risk for serious harm.
+- Major: Errors that seriously affect the understandability or usability of the content due to significant meaning changes.
+- Minor: Errors that do not seriously impede the usability or understandability but impact accuracy, consistency or fluency.
+- Neutral: The evaluator would prefer a different translation but it is an acceptable translation.

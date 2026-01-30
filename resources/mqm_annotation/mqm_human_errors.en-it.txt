@@ -1,0 +1,340 @@
+Example_1:
+English source: SUMMARY OR OBJECTIVE
+Dynamic and results-driven professional with extensive experience in educational instruction, team leadership, and strategic communications. Holds a Master of Business Administration with a specialization in Human Resources. Fosters collaborative team dynamics through employee involvement, continuous learning, and inspiring motivation. Adept at identifying challenges and implementing structured solutions, while maintaining organized workflows. Seeks opportunities to innovate and excel in challenging scenarios.
+Italian translation: SINTESI O OBIETTIVO
+Professionista dinamico e orientato ai risultati con vasta esperienza nell'insegnamento educativo, leadership di team e comunicazioni strategiche. Possiede un Master in Business Administration con specializzazione in Risorse Umane. Favorisce dinamiche di team collaborative attraverso il coinvolgimento dei dipendenti, l'apprendimento continuo e la motivazione ispiratrice. Abile nell'identificare sfide e nell'implementare soluzioni strutturate, mantenendo flussi di lavoro organizzati. Cerca opportunità per innovare ed eccellere in scenari sfidanti.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Accuracy/Mistranslation - "nell'insegnamento educativo"
+Neutral: No-error
+
+Example_2:
+English source: * Motivated with a positive approach to meet deadlines in high-pressure environments.  
+* Attention to detail with quick adaptability.  
+* Experience in client relations within the CPGR industry.
+Italian translation: * Motivazione e approccio positivo per rispettare le scadenze in ambienti ad alta pressione.
+* Attenzione ai dettagli con rapido adattamento.
+* Esperienza nelle relazioni con i clienti nel settore CPGR.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Accuracy/Mistranslation - "ad alta pressione"
+Neutral: No-error
+
+Example_3:
+English source: What insights from equipment maintenance experience could benefit IT budget planning?
+Italian translation: Quali intuizioni dall'esperienza nella manutenzione degli impianti potrebbero essere utili nella pianificazione del budget IT?
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "intuizioni"
+Minor: No-error
+Neutral: No-error
+
+Example_4:
+English source: Based on the candidate's experience with analytics platforms and client solutions, how prepared are they for the technical requirements of this role?
+Italian translation: In base all'esperienza del candidato con le piattaforme di analytics e le soluzioni per i clienti, quanto è preparato per i requisiti tecnici di questo ruolo?
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Omission - "analytics"
+Major: Style/Gender inclusive - "del candidato"
+Minor: No-error
+Neutral: No-error
+
+Example_5:
+English source: Associate of Arts in Liberal Studies
+[SCHOOL]
+June 2022 to June 2023
+Italian translation: Diploma di Associate of Arts in Studi Liberali
+[SCHOOL]
+Giugno 2022 a Giugno 2023
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Omission - "Diploma di Associate of Arts in Studi Liberali"
+Minor: No-error
+Neutral: No-error
+
+Example_6:
+English source: Certified Global Logistics Associate (2017)
+Italian translation: Certified Global Logistics Associate (2017)
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Omission - "Certified Global Logistics Associate (2017)"
+Minor: No-error
+Neutral: No-error
+
+Example_7:
+English source: Market Data Inc, Senior Relationship Manager, Global Finance           Oct 2004 - Feb 2008
+London
+• Managed 1,200 sell-side desktop licenses across the UK
+• Served as primary liaison with the market data group, ensuring product retention without compromise
+• Cultivated connections with key decision-makers, COOs, and trading heads
+Italian translation: Market Data Inc, Senior Relationship Manager, Finanza Globale           Ott 2004 - Feb 2008
+Londra
+• Gestito 1.200 licenze desktop sell-side nel Regno Unito
+• Stato interlocutore principale con il gruppo dati di mercato, garantendo la fidelizzazione del prodotto senza compromessi
+• Coltivato connessioni con decision maker chiave, COO e responsabili trading
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Grammar - "Gestito, Stato, Coltivato"
+Neutral: No-error
+
+Example_8:
+English source: With Lean and Six Sigma process improvement expertise, this candidate demonstrates foundational knowledge applicable to change management facilitation. Their Green Belt certification suggests methodical approaches to process changes that would transfer well to the testing strategies and change management activities required in the position.
+Italian translation: Con competenze nel miglioramento dei processi Lean e Six Sigma, questo candidato dimostra una conoscenza di base applicabile alla facilitazione della gestione del cambiamento. La loro certificazione Green Belt suggerisce approcci metodici ai cambiamenti dei processi che si trasferirebbero bene alle strategie di testing e alle attività di gestione del cambiamento richieste per la posizione.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Grammar - "loro"
+Neutral: No-error
+
+Example_9:
+English source: The candidate achieved 94% and 91% graduation rates through technology curriculum development in academic settings. While different from corporate environment, demonstrates ability to design effective technical learning paths and measure outcomes.
+Italian translation: Il candidato ha raggiunto tassi di laurea del 94% e del 91% attraverso lo sviluppo di curriculum tecnologici in contesti accademici. Pur essendo diverso dall'ambiente aziendale, dimostra la capacità di progettare percorsi di apprendimento tecnico efficaci e di misurare i risultati.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Grammar - "diverso"
+Neutral: No-error
+
+Example_10:
+English source: Strong foundation in customer service though context shift to healthcare environment needed.
+Italian translation: Solida esperienza nel servizio clienti, sebbene sia necessaria un'adattamento al contesto sanitario.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Spelling - "un'adattamento"
+Neutral: No-error
+
+Example_11:
+English source: - Maintain accurate customer accounts using credit notes and necessary corrections.
+- Address all issues related to litigations, claims, deductions, and returns to uphold service agreements.
+- Manage the authorization of order blocks and releases associated with credit issues or risks.
+- Communicate regularly with the Credit Manager and commercial teams to report on customer credit issues and respond to internal inquiries.
+- Escalate actions as needed on overdue accounts to ensure resolution.
+Italian translation: - Mantenere accurati i conti clienti utilizzando note di credito e le correzioni necessarie.
+- Gestire tutte le problematiche relative a contenziosi, reclami, deduzioni e resi per rispettare gli accordi di servizio.
+- Gestire l'autorizzazione dei blocchi e delle sbloccazioni degli ordini associati a problemi o rischi di credito.
+- Comunicare regolarmente con il Credit Manager e i team commerciali per segnalare problemi di credito clienti e rispondere alle richieste interne.
+- Escalare le azioni necessarie sui conti scaduti per garantire la risoluzione.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Terminology/Wrong term - "Escalare"
+Neutral: No-error
+
+Example_12:
+English source: Skills
+- Customer Service
+- Point of Sale (POS) Systems
+- Team Collaboration
+- Problem Solving
+- Inventory Management
+- Time Management
+- Effective Communication
+Italian translation: Competenze
+- Servizio Clienti
+- Sistemi di Punto Vendita (POS)
+- Collaborazione di Squadra
+- Problem Solving
+- Gestione Inventario
+- Gestione del Tempo
+- Comunicazione Efficace
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Terminology/Wrong term - "Collaborazione"
+Neutral: No-error
+
+Example_13:
+English source: Education• International Investment Certification
+• Diploma in Capital Markets
+• Completed CFA Level 1 Examination
+
+Italian translation: Istruzione
+• Certificazione Internazionale in Investimenti
+• Diploma in Mercati Capitali
+• Completato l'Esame CFA Livello 1
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Terminology/Wrong term - "Completato l'Esame"
+Neutral: No-error
+
+Example_14:
+English source: How well does the candidate's experience with inventory and supply management align with the position's requirements?
+Italian translation: Quanto bene l'esperienza del candidato nella gestione dell'inventario e delle forniture si allinea con i requisiti della posizione?
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "del candidato"
+Minor: No-error
+Neutral: No-error
+
+Example_15:
+English source: The candidate has demonstrated customer service abilities through: 1) "Proficient" rating in Customer Interaction Expertise assessment, 2) customer service experience in retail, financial consulting, and food service roles, 3) current role requiring "excellent customer service," and 4) specific skill listing in "Phone Communication." Their diverse industry experience suggests adaptability to different communication contexts.
+Italian translation: Il candidato ha dimostrato competenze nel servizio clienti attraverso: 1) una valutazione "Competente" nell'ambito della valutazione di Expertise nell'Interazione con il Cliente, 2) esperienza nel servizio clienti nei ruoli di vendita al dettaglio, consulenza finanziaria e ristorazione, 3) un ruolo attuale che richiede un "eccellente servizio clienti", e 4) un'elencazione specifica di competenze in "Comunicazione Telefonica." La loro esperienza in diversi settori suggerisce un'adattabilità a diversi contesti comunicativi.
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "Il candidato"
+Minor: Terminology/Wrong term - "un'elencazione specifica"
+Neutral: No-error
+
+Example_16:
+English source: **Quality Assurance Consultant**  
+[COMPANY] Associates  
+2001 – 2007  
+- Played a pivotal role in quality assurance for key transportation projects, guiding teams on compliance with exacting construction standards and non-destructive testing protocols.
+Italian translation: **Consulente Assicurazione Qualità**  
+[COMPANY] Associates  
+2001 – 2007  
+- Ha avuto un ruolo chiave nell'assicurazione qualità per importanti progetti di trasporto, guidando i team nel rispetto di severi standard costruttivi e protocolli di controllo non distruttivo.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Terminology/Wrong term - "Ha avuto un ruolo"
+Neutral: No-error
+
+Example_17:
+English source:  Job Summary  
+The Commercial Restaurant Manager plays a pivotal role in maintaining compliance with both global and national standards to ensure a safe and welcoming environment for both customers and team members. This position focuses on driving the commercial agenda through effective use of sales steering tools, food safety protocols, and promoting cultural cuisine themes.
+Italian translation:  Sintesi del Lavoro  
+Il Responsabile Commerciale Ristorante svolge un ruolo cruciale nel mantenere la conformità agli standard sia globali che nazionali per garantire un ambiente sicuro e accogliente sia per i clienti che per i membri del team. Questa posizione si concentra sulla promozione dell'agenda commerciale tramite l'uso efficace degli strumenti di gestione delle vendite, dei protocolli di sicurezza alimentare e la promozione di temi culinari culturali.
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "Il Responsabile"
+Minor: Accuracy/Mistranslation - "tramite"
+Neutral: No-error
+
+Example_18:
+English source: Education
+[SCHOOL], [STATE] - Pursuing BA in Business Management - June 2017
+[SCHOOL], [STATE] - Graduated July 2013
+Italian translation: Formazione
+[SCHOOL], [STATE] - Corso di Laurea in Economia Aziendale in corso - Giugno 2017
+[SCHOOL], [STATE] - Laureato Luglio 2013
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Terminology/Wrong term - "Corso di Laurea in Economia Aziendale in corso"
+Neutral: No-error
+
+Example_19:
+English source: Skills
+Office Suite Proficiency, Data Analysis with Spreadsheets, Graphic Design Software
+Italian translation: Competenze
+Competenza nel Pacchetto Office, Analisi Dati con Fogli di Calcolo, Software di Graphic Design
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Terminology/Wrong term - "Software di Graphic Design"
+Neutral: No-error
+
+Example_20:
+English source: Job Title
+Technical Course Developer
+Italian translation: Titolo di lavoro
+Sviluppatore di Corsi Tecnici
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "Sviluppatore"
+Minor: Terminology/Wrong term - "titolo del lavoro"
+Neutral: No-error
+
+Example_21:
+English source: Location
+Remote-friendly, with occasional travel to [CITY], [LOCATION] or [COUNTRY] as required.
+Italian translation: Località
+Possibilità di lavoro remoto, con viaggi occasionali a [CITY], [LOCATION] o [COUNTRY], secondo necessità.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Terminology/Wrong term - "Località"
+Neutral: No-error
+
+Example_22:
+English source: Job Summary: 
+The Technical Support Specialist will play a crucial role in providing effective on-site support services, ensuring seamless IT operations. This position requires a proactive individual capable of resolving technical issues, managing installations, and upgrading systems while adhering to established procedures.
+Italian translation: Riepilogo del lavoro:
+Lo Specialista di Supporto Tecnico svolgerà un ruolo cruciale nel fornire servizi di supporto on-site efficaci, garantendo operazioni IT senza intoppi. Questa posizione richiede una persona proattiva in grado di risolvere problemi tecnici, gestire installazioni e aggiornamenti di sistemi rispettando le procedure stabilite.
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "Lo Specialista"
+Minor: Terminology/Wrong term - "Riepilogo"
+Neutral: No-error
+
+Example_23:
+English source: How many years of directly relevant data science experience does the candidate possess in leadership positions?
+Italian translation: Quanti anni di esperienza in data science direttamente rilevante il candidato possiede in posizioni di leadership?
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "il candidato"
+Minor: No-error
+Neutral: No-error
+
+Example_24:
+English source: Job Summary: 
+The Customer Service Specialist will be responsible for addressing general inquiries, providing solutions, and serving as the point of contact for online orders. This role involves handling complex cases, processing payments, coordinating with service partners, and evaluating quality and warranty matters. 
+Italian translation: Riepilogo del lavoro:
+Lo Specialista del Servizio Clienti sarà responsabile di rispondere a domande generali, fornire soluzioni e fungere da punto di contatto per gli ordini online. Questo ruolo prevede la gestione di casi complessi, l'elaborazione dei pagamenti, il coordinamento con i partner di servizio e la valutazione di questioni relative alla qualità e alla garanzia.
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "Lo Specialista"
+Minor: No-error
+Neutral: No-error
+
+Example_25:
+English source: Job Summary:  
+We are seeking an applicant for the position of Assistant Vice President - Analytics. This role involves collaborating with the Analytics/Innovation HUB team to create advanced in-house solutions for organizations across various sectors including finance, supply chain, and commercial operations. The ideal candidate is a driven analytics expert with a passion for solving complex business problems and delivering value to clients.
+Italian translation: Riassunto della posizione:
+Siamo alla ricerca di un candidato per la posizione di Vice Presidente Assistente - Analytics. Questo ruolo prevede la collaborazione con il team Analytics/Innovation HUB per creare soluzioni avanzate interne per organizzazioni di vari settori, inclusi finanza, supply chain e operazioni commerciali. Il candidato ideale è un esperto di analytics motivato, con passione per risolvere problemi aziendali complessi e fornire valore ai clienti.
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "un candidato "
+Minor: No-error
+Neutral: No-error
+
+Example_26:
+English source: Job Summary: We are seeking a dedicated Administrative Coordinator for our evening shift from 3:30 PM to Midnight, Monday through Friday, with occasional flexibility required. This entry-level role involves supporting our Nursing Management team by scheduling meetings, organizing RN schedules, managing inventory, and ordering supplies. The position plays a crucial part in the smooth operation of our non-clinical support to a clinical team.
+Italian translation: Sintesi del lavoro: Cerchiamo un Coordinatore Amministrativo dedicato per il turno serale dalle 15:30 a mezzanotte, dal lunedì al venerdì, con occasionali necessità di flessibilità. Questo ruolo entry-level prevede il supporto al nostro team di Gestione Infermieristica tramite la pianificazione di riunioni, l'organizzazione dei turni degli infermieri registrati (RN), la gestione dell'inventario e l'ordinazione delle forniture. La posizione è fondamentale per garantire il corretto funzionamento del nostro supporto non clinico al team clinico.
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "un Coordinatore Amministrativo dedicato "
+Minor: No-error
+Neutral: No-error
+
+Example_27:
+English source: The candidate has experience delivering "high-quality dining experience to patrons" in a restaurant setting, but the resume lacks specific mention of compliance standards knowledge or regulatory familiarity in the food service industry.
+Italian translation: Il candidato ha esperienza nel fornire un "servizio di ristorazione di alta qualità ai clienti" in un contesto di ristorante, ma il curriculum manca di un riferimento specifico alla conoscenza delle norme di conformit\u00e0 o alla familiarit\u00e0 con la regolamentazione nel settore della ristorazione.
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "Il candidato"
+Minor: No-error
+Neutral: No-error

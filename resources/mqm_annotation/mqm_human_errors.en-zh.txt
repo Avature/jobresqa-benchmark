@@ -1,0 +1,304 @@
+Example_1:
+English source: References available upon request.
+Chinese translation: 推荐人信息可根据要求提供。
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "推荐人信息"
+Minor: Terminology/Inconsistent use - "可根据要求提供"
+Neutral: No-error
+
+Example_2:
+English source: The candidate expresses enthusiasm for professional environments, states they thrive in dynamic settings, and demonstrates commitment to ongoing development - attitudes that align well with the company's forward-thinking environment.
+Chinese translation: 候选人表达了对专业环境的热情，表示他们在充满活力的环境中茁壮成长，并展现了对持续发展的承诺——这些态度与公司前瞻性的环境非常契合。
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "专业环境"
+Major: Linguistic conventions/Grammar - "对持续发展的承诺"
+Minor: Linguistic conventions/Grammar - "茁壮成长"
+Neutral: No-error
+
+Example_3:
+English source: Job Summary
+Join a team of passionate education experts dedicated to delivering high-quality training. We work with a diverse range of [COMPANY] products, encompassing advanced routing, security, and data center technologies. By providing training across these products, instructors gain a deep sense of accomplishment and expertise.
+Chinese translation: 职位概要
+加入一支充满热情的教育专家团队，致力于提供高质量培训。我们涉及多样化的[COMPANY]产品，涵盖先进的路由、安全和数据中心技术。通过对这些产品进行培训，讲师们获得深厚的成就感和专业知识。
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "涉及多样化的[COMPANY]产品"
+Major: Accuracy/Mistranslation - "对这些产品进行培训"
+Major: Linguistic conventions/Grammar - "深厚的成就感"
+Minor: No-error
+Neutral: No-error
+
+Example_4:
+English source: How does the escape room experience uniquely prepare for customer education?
+Chinese translation: 密室逃脱体验如何独特地为客户教育做准备？
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "密室逃脱体验"
+Minor: Linguistic conventions/Grammar - "如何独特地为客户教育做准备"
+Neutral: No-error
+
+Example_5:
+English source: The resume provides little evidence of experience working with cross-functional teams in a professional context.
+Chinese translation: 简历几乎没有提供在专业环境中与跨职能团队合作经验的证据。
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "专业环境"
+Minor: No-error
+Neutral: Linguistic conventions/Grammar - "提供在专业环境中与跨职能团队合作经验的证据"
+
+Example_6:
+English source: The candidate's experience "collaborating on a business development initiative to optimize customer service processes" provides a modest foundation for implementing commercial strategy, though lacks specific context and scale.
+Chinese translation: 候选人“参与协作商业发展项目以优化客户服务流程”的经验，为实施商业策略提供了一个适度的基础，尽管缺乏具体的背景和规模。
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "商业发展项目"
+Major: Linguistic conventions/Grammar - "提供了一个适度的基础"
+Major: Linguistic conventions/Grammar - "缺乏具体的背景和规模"
+Minor: No-error
+Neutral: No-error
+
+Example_7:
+English source: April 2014 - August 2014
+Coastal Surf and Skate, [STATE] - Aquatic and Board Sports Coach
+    Certified Water Safety Instructor
+    Conducted group lessons with a focus on personalized attention
+    Managed oversight of up to 25 participants at the skate facility
+    Assisted in retail operations as needed
+Chinese translation: 2014年4月 - 2014年8月
+海岸冲浪与滑板，[STATE] - 水上及板类运动教练
+    认证水上安全教练
+    开展注重个性化的团体课程
+    负责滑板场最多25名参与者的管理监督
+    根据需要协助零售运营
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "海岸冲浪与滑板"
+Minor: Linguistic conventions/Grammar - "最多25名参与者"
+Neutral: No-error
+
+Example_8:
+English source: How might the candidate's electronic tinkering hobby enhance problem-solving capabilities?
+Chinese translation: 候选人电子 tinkering 爱好如何提升解决问题的能力？
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Omission - "候选人电子 tinkering 爱好"
+Minor: No-error
+Neutral: No-error
+
+Example_9:
+English source: Personal interest in electronic tinkering suggests continuous learning mindset and deep understanding of technical systems, valuable for creative problem-solving in IT support.
+Chinese translation: 对电子设备的个人兴趣表明了持续学习的心态和对技术系统的深刻理解，这对于IT支持中的创新性问题解决非常有价值。
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Omission - "对电子设备的个人兴趣"
+Minor: Linguistic conventions/Grammar - "表明了持续学习的心态和对技术系统的深刻理解"
+Neutral: No-error
+
+Example_10:
+English source: Basic POS system experience relevant but insufficient compared to broader systems management requirements.
+Chinese translation: 基础的POS系统经验相关但相比更广泛的系统管理要求仍然不足。
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Punctuation - "基础的POS系统经验相关但相比更广泛的系统管理要求仍然不足。"
+Minor: Linguistic conventions/Grammar - "相关"
+Minor: Linguistic conventions/Grammar - "相比更广泛的系统管理要求"
+Neutral: No-error
+
+Example_11:
+English source:  Key Responsibilities  
+- Implement the commercial strategy and coordinate with stakeholders to execute the business calendar effectively.
+- Execute communication strategies for the retail food sector across the store.
+Chinese translation:  主要职责  
+- 实施商业战略，与利益相关者协调，有效执行业务日历。
+- 执行店内零售食品部门的沟通策略。
+
+MQM annotations:
+Critical: No-error
+Major: Linguistic conventions/Grammar - "执行业务日历"
+Major: Accuracy/Mistranslation - "零售食品部门"
+Minor: Linguistic conventions/Grammar - "执行店内零售食品部门的沟通策略"
+Neutral: No-error
+
+Example_12:
+English source: To what extent does the candidate's experience prepare them for transitions from experimental to full-scale production?
+Chinese translation: 候选人的经验在多大程度上为他们从实验阶段向全规模生产过渡做好了准备？
+
+MQM annotations:
+Critical: No-error
+Major: Linguistic conventions/Grammar - "在多大程度上为他们从实验阶段向全规模生产过渡做好了准备"
+Minor: No-error
+Neutral: No-error
+
+Example_13:
+English source: Company Overview
+[COMPANY] Learning Solutions provides robust and personalized skill enhancement programs. We facilitate the swift adoption of essential and progressive technologies. Our main goal is to help [COMPANY] clients maximize their technology investments. 
+Chinese translation: 公司简介
+[COMPANY]学习解决方案提供强大且个性化的技能提升项目。我们促进必要且前沿技术的快速采纳。我们的主要目标是帮助[COMPANY]客户最大化其技术投资。
+
+MQM annotations:
+Critical: No-error
+Major: Linguistic conventions/Grammar - "我们促进必要且前沿技术的快速采纳"
+Major: Linguistic conventions/Grammar - "最大化其技术投资"
+Minor: No-error
+Neutral: No-error
+
+Example_14:
+English source: Bachelor of Business Science, [SCHOOL], [CITY], [STATE]
+- Graduated Summa Cum Laude with Dean's List Honors
+Chinese translation: 商业科学学士，[SCHOOL]，[CITY]，[STATE]
+- 毕业荣获最高荣誉（优等生）、院长名单
+
+MQM annotations:
+Critical: No-error
+Major: Linguistic conventions/Grammar - "毕业荣获最高荣誉（优等生）、院长名单"
+Minor: No-error
+Neutral: No-error
+
+Example_15:
+English source: - Manage the authorization of order blocks and releases associated with credit issues or risks.
+- Communicate regularly with the Credit Manager and commercial teams to report on customer credit issues and respond to internal inquiries.
+- Escalate actions as needed on overdue accounts to ensure resolution.
+Chinese translation: - 管理与信用问题或风险相关的订单阻塞和释放授权。
+- 定期与信贷经理及商务团队沟通，报告客户信用问题并回应内部查询。
+- 根据需要对逾期账户采取升级措施，确保问题得到解决。
+
+MQM annotations:
+Critical: No-error
+Major: Linguistic conventions/Grammar - "订单阻塞和释放"
+Minor: Linguistic conventions/Grammar - "报告客户信用问题"
+Minor: Linguistic conventions/Grammar - "授权"
+Neutral: No-error
+
+Example_16:
+English source: Mixed readiness - strong business analytics but potential technical gaps.
+Chinese translation: 混合的准备状态——业务分析能力强，但可能存在技术上的差距。
+
+MQM annotations:
+Critical: No-error
+Major: Linguistic conventions/Grammar - "混合的准备状态"
+Minor: Accuracy/Mistranslation - "业务分析能力强"
+Minor: Linguistic conventions/Grammar - "存在技术上的差距"
+Neutral: No-error
+
+Example_17:
+English source: 01/2021 - 12/2021 Puzzle Escape Adventure Rooms
+Game Associate
+- Guided participants through game scenarios, offering hints while ensuring gameplay integrity.
+- Conducted room resets promptly, maintaining high standards for incoming groups.
+Chinese translation: 2021/01 - 2021/12 逃脱谜题冒险室
+游戏助理
+- 引导参与者完成游戏场景，提供提示同时保证游戏的公平性。
+- 及时完成游戏房间重置，保持对新组别的高标准。
+
+MQM annotations:
+Critical: No-error
+Major: Linguistic conventions/Grammar - "逃脱谜题冒险室"
+Major: Linguistic conventions/Grammar - "保持对新组别的高标准"
+Minor: Linguistic conventions/Grammar - "提供提示"
+Neutral: No-error
+
+Example_18:
+English source: To what extent does the candidate's client relationship management experience prepare them for the strategic partnership aspects of this role?
+Chinese translation: 候选人在客户关系管理方面的经验在多大程度上为他们胜任该职位的战略合作伙伴关系部分做好了准备？
+
+MQM annotations:
+Critical: No-error
+Major: Linguistic conventions/Grammar - "在多大程度上为他们胜任该职位的战略合作伙伴关系部分做好了准备"
+Minor: No-error
+Neutral: No-error
+
+Example_19:
+English source: Experience guiding participants through escape room scenarios demonstrates ability to explain complex concepts and provide assistance while maintaining customer autonomy - skills transferable to educating customers about home furnishings.
+Chinese translation: 引导参与者完成密室逃脱场景的经验，展示了解释复杂概念和提供帮助的能力，同时保持客户自主性——这些技能可转移用于教育客户关于家居用品的知识。
+
+MQM annotations:
+Critical: No-error
+Major: Linguistic conventions/Grammar - "展示了解释复杂概念和提供帮助的能力，同时保持客户自主性"
+Minor: No-error
+Neutral: No-error
+
+Example_20:
+English source: Does the resume indicate familiarity with food service industry standards important to the position?
+Chinese translation: 简历是否表明熟悉该职位所需的重要餐饮服务行业标准？
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Grammar - "熟悉"
+Neutral: No-error
+
+Example_21:
+English source:       • Acquired practical experience with modern tools and methodologies such as R, SQL, and various data visualization libraries. Engaged in stimulating projects focused on solving real-world issues in areas like predictive modeling and data-driven decision-making.
+      • As a Data Science Trainee at [COMPANY], I was part of an energetic and collaborative team that emphasized creativity, innovation, and ongoing education. The company provided meaningful work experiences and mentoring opportunities instrumental for skill enhancement and career progression.
+Chinese translation:       • 掌握现代工具和方法论的实际应用，如R、SQL及多种数据可视化库。参与解决现实问题的激动人心项目，涉及预测建模和数据驱动决策等领域。
+      • 作为[COMPANY]的数据科学培训生，我是一个充满活力且协作紧密团队的一员，该团队强调创造力、创新和持续学习。公司提供富有意义的工作经验和指导机会，有助于技能提升和职业发展。
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Grammar - "我是一个充满活力且协作紧密团队的一员"
+Neutral: No-error
+
+Example_22:
+English source: Financial Operations Coordinator, [COMPANY], [CITY], [STATE] 2000–2006
+- Managed financial records, payable accounts, and payroll leveraging computerized systems.
+Chinese translation: 财务运营协调员，[COMPANY]，[CITY]，[STATE] 2000–2006
+- 利用计算机系统管理财务记录、应付账款和薪资。
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Grammar - "2000–2006"
+Neutral: No-error
+
+Example_23:
+English source: 
+Professional Experience
+Chinese translation: 
+专业经历
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Inconsistent use - "专业经历"
+Minor: No-error
+Neutral: No-error
+
+Example_24:
+English source: January 2015 - Present (Seasonal Basis in [STATE])
+Mediterranean Bistro, [STATE] - Hospitality Specialist
+    Deliver high-quality dining experience to patrons
+    Proficient in PROrestaurant POS systems
+Chinese translation: 2015年1月 - 至今（[STATE]季节性工作）
+地中海小酒馆，[STATE] - 酒店服务专家
+    为顾客提供高质量的用餐体验
+    精通PROrestaurant收银系统
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Inconsistent use - "酒店服务专家"
+Minor: Linguistic conventions/Grammar - "高质量"
+Neutral: No-error
+
+Example_25:
+English source: The candidate's current role involves evaluating financial risks, collaborating with executive teams on credit strategies, and overseeing debt collections - experiences that directly align with the junior position's responsibilities for credit issue management and team communication, though at a more senior level.
+Chinese translation: 该候选人目前的职位涉及评估财务风险、与执行团队合作制定信贷策略以及监督债务催收——这些经验与初级职位在信用问题管理和团队沟通方面的职责直接相关，尽管职位级别较高。
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Wrong term - "执行团队"
+Minor: Linguistic conventions/Grammar - "尽管职位级别较高"
+Minor: Terminology/Wrong term - "信用问题管理"
+Neutral: No-error

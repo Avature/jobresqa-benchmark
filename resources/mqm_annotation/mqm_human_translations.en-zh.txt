@@ -1,0 +1,163 @@
+Example_1:
+English source: References available upon request.
+Chinese translation: 推荐信可按需提供。
+
+
+Example_2:
+English source: The candidate expresses enthusiasm for professional environments, states they thrive in dynamic settings, and demonstrates commitment to ongoing development - attitudes that align well with the company's forward-thinking environment.
+Chinese translation: 候选人表现出对工作环境的热情，表示他们在充满活力的环境中可以快速成长，并展现了对持续发展的决心——这些态度与公司前瞻性的环境非常契合。
+
+
+Example_3:
+English source: Job Summary
+Join a team of passionate education experts dedicated to delivering high-quality training. We work with a diverse range of [COMPANY] products, encompassing advanced routing, security, and data center technologies. By providing training across these products, instructors gain a deep sense of accomplishment and expertise.
+Chinese translation: 职位概述
+ 加入一支充满热情的教育专家团队，致力于提供高质量培训。我们与[COMPANY]就多种产品达成合作关系，涵盖先进的路由、安全和数据中心技术。通过提供这些产品的培训，讲师们获得强烈的成就感和专业知识。
+
+
+Example_4:
+English source: How does the escape room experience uniquely prepare for customer education?
+Chinese translation: 密室逃脱的工作经历如何独特地助力客户教育？
+
+
+Example_5:
+English source: The resume provides little evidence of experience working with cross-functional teams in a professional context.
+Chinese translation: 简历几乎没有体现在职业场景中与跨职能团队合作的经验。
+
+
+Example_6:
+English source: The candidate's experience "collaborating on a business development initiative to optimize customer service processes" provides a modest foundation for implementing commercial strategy, though lacks specific context and scale.
+Chinese translation: 候选人“参与协作业务发展项目以优化客户服务流程”的经验，为实施商业策略奠定了一定的基础，尽管缺乏具体的背景和规模描述。
+
+
+Example_7:
+English source: April 2014 - August 2014
+Coastal Surf and Skate, [STATE] - Aquatic and Board Sports Coach
+    Certified Water Safety Instructor
+    Conducted group lessons with a focus on personalized attention
+    Managed oversight of up to 25 participants at the skate facility
+    Assisted in retail operations as needed
+Chinese translation: 2014年4月 - 2014年8月
+ 海岸冲浪滑板店，[STATE] - 水上及板类运动教练
+  认证水上安全教练
+  开展注重个性化的团体课程
+  负责滑板场多达25名学员的管理监督
+  根据需要协助零售运营
+
+
+Example_8:
+English source: How might the candidate's electronic tinkering hobby enhance problem-solving capabilities?
+Chinese translation: 候选人的电子设备维修爱好如何提升解决问题的能力？
+
+
+Example_9:
+English source: Personal interest in electronic tinkering suggests continuous learning mindset and deep understanding of technical systems, valuable for creative problem-solving in IT support.
+Chinese translation: 电子设备维修的个人兴趣表明了候选人持续学习的心态和对技术系统的深刻理解，这对于IT支持中的创新性问题解决非常有价值。
+
+
+Example_10:
+English source: Basic POS system experience relevant but insufficient compared to broader systems management requirements.
+Chinese translation: 基本的POS系统经验与职位相关，但与更广泛的系统管理要求相比，仍然不足。
+
+
+Example_11:
+English source: Key Responsibilities  
+- Implement the commercial strategy and coordinate with stakeholders to execute the business calendar effectively.
+- Execute communication strategies for the retail food sector across the store.
+Chinese translation: 主要职责 
+ - 实施商业战略，与利益相关者协调，有效执行业务计划。
+ - 在店内针对零售餐饮板块执行沟通策略。
+
+
+Example_12:
+English source: To what extent does the candidate's experience prepare them for transitions from experimental to full-scale production?
+Chinese translation: 候选人的经验对他们从实验阶段向全规模生产过渡的作用有多大？
+
+
+Example_13:
+English source: Company Overview
+[COMPANY] Learning Solutions provides robust and personalized skill enhancement programs. We facilitate the swift adoption of essential and progressive technologies. Our main goal is to help [COMPANY] clients maximize their technology investments.
+Chinese translation: 公司简介
+ [COMPANY]学习解决方案提供强大且个性化的技能提升项目。我们助力客户快速掌握关键和前沿技术。我们的主要目标是帮助[COMPANY]客户实现技术投资价值最大化。
+
+
+Example_14:
+English source: Bachelor of Business Science, [SCHOOL], [CITY], [STATE]
+- Graduated Summa Cum Laude with Dean's List Honors
+Chinese translation: 商业科学学士，[SCHOOL]，[CITY]，[STATE]
+ - 以最高荣誉（Summa Cum Laude）毕业，获院长荣誉名单表彰
+
+
+Example_15:
+English source: - Manage the authorization of order blocks and releases associated with credit issues or risks.
+- Communicate regularly with the Credit Manager and commercial teams to report on customer credit issues and respond to internal inquiries.
+- Escalate actions as needed on overdue accounts to ensure resolution.
+Chinese translation: - 管理与信用问题或风险相关的订单冻结和解冻的审批。
+ - 定期与信贷经理及商务团队沟通，汇报客户信用问题并回应内部查询。
+ - 根据需要对逾期账户采取升级措施，确保问题得到解决。
+
+
+Example_16:
+English source: Mixed readiness - strong business analytics but potential technical gaps.
+Chinese translation: 准备程度参差不齐——商业分析能力强，但可能存在技术短板。
+
+
+Example_17:
+English source: 01/2021 - 12/2021 Puzzle Escape Adventure Rooms
+Game Associate
+- Guided participants through game scenarios, offering hints while ensuring gameplay integrity.
+- Conducted room resets promptly, maintaining high standards for incoming groups.
+Chinese translation: 2021/01 - 2021/12 密室逃脱冒险屋
+ 游戏助理
+ - 引导参与者完成游戏场景，提供线索同时保证游戏的公平性。
+ - 及时完成游戏房间重置，为下一组参与者维持高标准体验。
+
+
+Example_18:
+English source: To what extent does the candidate's client relationship management experience prepare them for the strategic partnership aspects of this role?
+Chinese translation: 候选人在客户关系管理方面的经验对他们胜任该职位的战略合作伙伴关系管理的作用有多大？
+
+
+Example_19:
+English source: Experience guiding participants through escape room scenarios demonstrates ability to explain complex concepts and provide assistance while maintaining customer autonomy - skills transferable to educating customers about home furnishings.
+Chinese translation: 引导参与者完成密室逃脱场景的经验，展示了候选人具备解释复杂概念并在保持客户自主性的同时提供协助的能力——这些技能可转移用于教育客户关于家居用品的知识。
+
+
+Example_20:
+English source: Does the resume indicate familiarity with food service industry standards important to the position?
+Chinese translation: 简历是否表明候选人熟悉该职位所需的重要餐饮服务行业标准？
+
+
+Example_21:
+English source: • Acquired practical experience with modern tools and methodologies such as R, SQL, and various data visualization libraries. Engaged in stimulating projects focused on solving real-world issues in areas like predictive modeling and data-driven decision-making.
+      • As a Data Science Trainee at [COMPANY], I was part of an energetic and collaborative team that emphasized creativity, innovation, and ongoing education. The company provided meaningful work experiences and mentoring opportunities instrumental for skill enhancement and career progression.
+Chinese translation: • 掌握现代工具和方法论的实际应用，如R、SQL及多种数据可视化库。参与解决现实问题的激动人心项目，涉及预测建模和数据驱动决策等领域。
+  • 作为[COMPANY]的数据科学培训生，我加入了一个充满活力且协作紧密的团队，该团队强调创造力、创新和持续学习。公司提供富有意义的工作经验和指导机会，有助于技能提升和职业发展。
+
+
+Example_22:
+English source: Financial Operations Coordinator, [COMPANY], [CITY], [STATE] 2000–2006
+- Managed financial records, payable accounts, and payroll leveraging computerized systems.
+Chinese translation: 财务运营协调员，[COMPANY]，[CITY]，[STATE] 2000年–2006年
+ - 利用计算机系统管理财务记录、应付账款和薪资。
+
+
+Example_23:
+English source: Professional Experience
+Chinese translation: 工作经历
+
+
+Example_24:
+English source: January 2015 - Present (Seasonal Basis in [STATE])
+Mediterranean Bistro, [STATE] - Hospitality Specialist
+    Deliver high-quality dining experience to patrons
+    Proficient in PROrestaurant POS systems
+Chinese translation: 2015年1月 - 至今（[STATE]季节性工作）
+ 地中海小酒馆，[STATE] - 餐饮服务专员
+  为顾客提供高品质的用餐体验
+  精通PROrestaurant收银系统
+
+
+Example_25:
+English source: The candidate's current role involves evaluating financial risks, collaborating with executive teams on credit strategies, and overseeing debt collections - experiences that directly align with the junior position's responsibilities for credit issue management and team communication, though at a more senior level.
+Chinese translation: 该候选人目前的职位涉及评估财务风险、与高管团队合作制定信贷策略以及监督债务催收——这些经验与初级职位在信贷问题管理和团队沟通方面的职责直接相关，尽管其职位级别更高。

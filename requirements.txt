@@ -1,0 +1,11 @@
+openai==1.66.5
+langchain-chroma==0.2.2
+langchain-huggingface==0.1.2
+langchain-aws==0.2.30
+langchain==0.3.21
+langchain-core==0.3.80
+langchain-openai==0.2.11
+python-dotenv==1.1.1
+json-repair==0.40.0
+deepeval==3.7.5
+pandas==2.3.3

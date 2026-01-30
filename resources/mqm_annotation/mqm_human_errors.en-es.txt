@@ -1,0 +1,406 @@
+Example_1:
+English source: 
+Note: Indeed Assessments provides skills tests to indicate personal aptitude but does not qualify as professional licensure or guarantee updates in specific fields.
+Spanish translation: Nota: Las Evaluaciones de Indeed proporcionan pruebas de habilidades para indicar aptitud personal pero no califican como licencias profesionales ni garantizan actualizaciones en campos específicos.
+
+MQM annotations:
+Critical: Accuracy/Mistranslation - "Las Evaluaciones de Indeed proporcionan"
+Major: No-error
+Minor: No-error
+Neutral: No-error
+
+Example_2:
+English source: The candidate shows extensive leadership experience through hiring, developing teams, and mentoring (especially in Equity Brokerage Services role), but their team leadership has been primarily in financial services rather than technical teams. They have experience as a consultant and mentor, but may need to adapt their approach for leading technical specialists.
+Spanish translation: El candidato muestra una amplia experiencia en liderazgo a través de la contratación, el desarrollo de equipos y la mentoría (especialmente en el rol de Servicios de Corretaje de Equity), pero su liderazgo de equipo ha sido principalmente en servicios financieros más que en equipos técnicos. Tiene experiencia como consultor y mentor, pero puede que necesite adaptar su enfoque para liderar a especialistas técnicos.
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "Equity"
+Major: Style/Gender inclusive - "El candidato"
+Major: Style/Gender inclusive - "consultor y mentor"
+Minor: No-error
+Neutral: No-error
+
+Example_3:
+English source: Has built and maintained executive relationships across multiple roles: managed relationships with trading desk clients, COOs, and key decision-makers; led client management for Americas region; responsible for strategic growth and stakeholder relationships in current role. History of client retention and relationship building at senior levels.
+Spanish translation: Ha construido y mantenido relaciones ejecutivas en múltiples roles: gestionó relaciones con clientes del escritorio de trading, directores de operaciones (COOs) y tomadores de decisiones clave; lideró la gestión de clientes para la región de las Américas; responsable del crecimiento estratégico y las relaciones con los interesados en el puesto actual. Historial de retención de clientes y construcción de relaciones a nivel senior.
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Wrong term - "escritorio de trading"
+Minor: Linguistic conventions/Spelling - "COOs"
+Minor: Terminology/Wrong term - "tomadores de decisiones"
+Neutral: No-error
+
+Example_4:
+English source: Recent experience managing transactions and inventory checks in retail franchise provides understanding of order processing and stock management, valuable for online order support.
+Spanish translation: La experiencia reciente en la gestión de transacciones y verificaciones de inventario en una franquicia minorista proporciona comprensión del procesamiento de pedidos y la gestión de stock, valiosa para el soporte de pedidos en línea.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Accuracy/Mistranslation - "stock"
+Neutral: No-error
+
+Example_5:
+English source: **Certifications and Licenses**
+- Certified Welding Inspector (AWS-CWI)
+- Certified ISO Internal/External Auditor
+- Lean Six Sigma Green Belt
+Spanish translation: **Certificaciones y Licencias**
+- Inspector Certificado de Soldadura (AWS-CWI)
+- Auditor Interno/Externo Certificado ISO
+- Cinturón Verde Lean Six Sigma
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "Cinturón Verde Lean Six Sigma"
+Minor: No-error
+Neutral: No-error
+
+Example_6:
+English source: Preferred Qualifications  
+* Demonstrated ability to mentor and impart knowledge to peers.
+Spanish translation: Calificaciones Preferidas
+* Capacidad demostrada para mentorizar y transmitir conocimientos a los compañeros.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Locale convention/Entity format - "mentorizar"
+Neutral: No-error
+
+Example_7:
+English source: Location  
+This role offers flexibility with options for remote work or being based near [COMPANY]'s headquarters in [COUNTRY].
+Spanish translation: Ubicación
+Este puesto ofrece flexibilidad con opciones para trabajar de forma remota o estar basado cerca de la sede de [COMPANY] en [COUNTRY].
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Accuracy/Mistranslation - "estar basado cerca"
+Neutral: No-error
+
+Example_8:
+English source: Application Details
+Please submit your application through our careers page or contact us at [EMAIL] for more information. We look forward to your application and the potential to collaborate in driving innovative solutions.
+Spanish translation: Detalles de la Solicitud
+Por favor, envíe su solicitud a través de nuestra página de carreras o contáctenos en [EMAIL] para más información. Esperamos su candidatura y la posibilidad de colaborar en la creación de soluciones innovadoras.
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Wrong term - "candidatura"
+Minor: Accuracy/Mistranslation - "Por favor, envíe"
+Neutral: No-error
+
+Example_9:
+English source: VOLUNTEER EXPERIENCE
+- Community technology workshop facilitator, empowering local residents with basic computing skills
+Spanish translation: EXPERIENCIA VOLUNTARIA
+- Facilitadora de talleres comunitarios de tecnología, capacitando a residentes locales en habilidades informáticas básicas
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "EXPERIENCIA VOLUNTARIA"
+Minor: Linguistic conventions/Grammar - "Facilitadora de"
+Minor: Linguistic conventions/Grammar - " capacitando a"
+Neutral: No-error
+
+Example_10:
+English source: - Maintain accurate customer accounts using credit notes and necessary corrections.
+- Address all issues related to litigations, claims, deductions, and returns to uphold service agreements.
+- Manage the authorization of order blocks and releases associated with credit issues or risks.
+Spanish translation: - Mantener cuentas de clientes precisas utilizando notas de crédito y correcciones necesarias.
+- Atender todos los asuntos relacionados con litigios, reclamaciones, deducciones y devoluciones para mantener los acuerdos de servicio.
+- Gestionar la autorización de bloqueos y liberaciones de pedidos relacionados con problemas o riesgos de crédito.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Accuracy/Mistranslation - " y correcciones"
+Neutral: No-error
+
+Example_11:
+English source:    • Completed coursework in Leadership, Marketing Strategy, and Organizational Management
+   • Thesis on Collaborative Institutions in Emerging Digital Markets
+   • Overall GPA: 4.5 out of 5
+Spanish translation:    • Cursos completados en Liderazgo, Estrategia de Marketing y Gestión Organizacional
+   • Tesis sobre Instituciones Colaborativas en Mercados Digitales Emergentes
+   • GPA total: 4.5 de 5
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Locale convention/Entity format - "4.5"
+Neutral: Locale convention/Entity format - "GPA"
+
+Example_12:
+English source: While the candidate has finance certifications and partial CFA completion, they don't specifically have the "Bachelor's degree in Computer Science/Information Technology or Master's in Data Analytics" mentioned in requirements.
+Spanish translation: Aunque el candidato cuenta con certificaciones en finanzas y ha completado parcialmente el CFA, no posee específicamente el "título de grado en Ciencias de la Computación/Tecnologías de la Información o la maestría en Análisis de Datos" mencionados en los requisitos.
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "ha completado parcialmente el CFA"
+Major: Style/Gender inclusive - "el candidato"
+Minor: No-error
+Neutral: No-error
+
+Example_13:
+English source: **References**
+References available upon request.
+Spanish translation: **Referencias**
+Referencias disponibles a petición.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Locale convention/Entity format - "a petición"
+Neutral: No-error
+
+Example_14:
+English source: • Oversaw a $25MM operation integrating desktop solutions and data feeds
+• Led hiring and talent development for a growing and youthful team
+• Advanced from EMEA Account Manager, achieving company-high retention rates
+Spanish translation: • Supervisó una operación de $25MM que integraba soluciones de escritorio y fuentes de datos
+• Dirigió la contratación y desarrollo de talento para un equipo creciente y joven
+• Ascendió desde Gerente de Cuentas EMEA, logrando tasas de retención máximas en la empresa
+
+MQM annotations:
+Critical: Terminology/Wrong term - "$25MM "
+Major: No-error
+Minor: Linguistic conventions/Grammar - "Cuentas EMEA"
+Minor: Accuracy/Mistranslation - "logrando"
+Neutral: No-error
+
+Example_15:
+English source: Supply chain coordination experience provides relevant collaborative skills transferable to hardware compliance environment.
+Spanish translation: La experiencia en la coordinación de la cadena de suministro proporciona habilidades colaborativas relevantes que son transferibles al entorno de cumplimiento de hardware.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Terminology/Wrong term - "relevantes"
+Neutral: No-error
+
+Example_16:
+English source: Application Details
+If this role aligns with your skills and ambitions, we encourage you to apply! Kindly reach out with your resume and cover letter to [EMAIL].
+Spanish translation: Detalles para Aplicar
+Si este rol se ajusta a tus habilidades y ambiciones, ¡te animamos a postularte! Por favor, envía tu currículum y carta de presentación a [EMAIL].
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Wrong term - "Aplicar"
+Minor: No-error
+Neutral: No-error
+
+Example_17:
+English source: While the candidate possesses extensive experience in quality assurance, project management, and engineering roles spanning over 35 years, there is no direct mention of application specialist positions or technical software configuration responsibilities as outlined in the JD.
+Spanish translation: Aunque el candidato posee una amplia experiencia en aseguramiento de calidad, gestión de proyectos y roles de ingeniería que abarcan más de 35 años, no hay una mención directa de posiciones como especialista de aplicaciones o responsabilidades técnicas de configuración de software según lo descrito en la JD.
+
+MQM annotations:
+Critical: No-error
+Major: Terminology/Wrong term - "posiciones "
+Major: Accuracy/Mistranslation - "la JD"
+Major: Style/Gender inclusive - "el candidato"
+Minor: No-error
+Neutral: No-error
+
+Example_18:
+English source: Has managed major operations ($110MM in Asia), led teams across regions, and overseen complex integration projects. Experience includes crafting commercial frameworks, operational blueprints, and managing growth initiatives, all relevant to PMO responsibilities.
+Spanish translation: Ha gestionado operaciones principales (110 millones de dólares en Asia), liderado equipos a lo largo de regiones y supervisado proyectos complejos de integración. La experiencia incluye la elaboración de marcos comerciales, planos operativos y la gestión de iniciativas de crecimiento, todo ello relevante para las responsabilidades de PMO.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Terminology/Wrong term - "relevante"
+Minor: Linguistic conventions/Grammar - "de PMO"
+Neutral: No-error
+
+Example_19:
+English source: Volunteer Experience
+• Financial Literary Instructor at Community Outreach Programs
+Spanish translation: Experiencia Voluntaria
+• Instructor de Alfabetización Financiera en Programas Comunitarios
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "Experiencia Voluntaria"
+Minor: No-error
+Neutral: No-error
+
+Example_20:
+English source: The candidate's current role as Financial Credit Specialist closely aligns with the Junior Credit Specialist position, though at a more senior level with responsibilities including establishing credit lines up to $10 million and serving as an authorized executive representative.
+Spanish translation: El rol actual del candidato como Especialista en Crédito Financiero se alinea estrechamente con el puesto de Especialista Junior en Crédito, aunque a un nivel más senior con responsabilidades que incluyen el establecimiento de líneas de crédito de hasta 10 millones de dólares y actuar como representante ejecutivo autorizado.
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "del candidato"
+Major: Style/Gender inclusive - "representante ejecutivo autorizado."
+Minor: Linguistic conventions/Spelling - "senior"
+Neutral: No-error
+
+Example_21:
+English source: Could it be assumed that the candidate can adapt their experience to the responsibilities for this junior position offered?
+Spanish translation: ¿Se podría asumir que el candidato puede adaptar su experiencia a las responsabilidades de este puesto junior ofrecido?
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "el candidato"
+Minor: Linguistic conventions/Spelling - "junior"
+Neutral: No-error
+
+Example_22:
+English source: Associate of Arts in Liberal Studies
+[SCHOOL]
+June 2022 to June 2023
+Spanish translation: Asociado en Artes en Estudios Liberales
+[SCHOOL]
+Junio 2022 a Junio 2023
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Grammar - "Junio 2022 a Junio 2023"
+Neutral: No-error
+
+Example_23:
+English source: High School Diploma in General Academics
+[SCHOOL]
+August 1994 to May 1998
+Spanish translation: Diploma de Escuela Secundaria en Académicos Generales
+[SCHOOL]
+Agosto 1994 a Mayo 1998
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Grammar - "Agosto 1994 a Mayo 1998"
+Neutral: No-error
+
+Example_24:
+English source:    • Administered a fiscal portfolio totaling €300 million
+   • Handled derivative financial instruments
+   • Drafted monthly risk assessments
+Spanish translation:    • Administrar una cartera fiscal total de €300 millones
+   • Manejar instrumentos financieros derivados
+   • Redactar evaluaciones mensuales de riesgos
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Accuracy/Mistranslation - "Administra"
+Minor: Accuracy/Mistranslation - "Manejar "
+Minor: Accuracy/Mistranslation - "Redactar"
+Neutral: No-error
+
+Example_25:
+English source:    • Supported CFO in assembling monthly and annual fiscal summaries, executive reports, and strategic plans
+   • Guided new recruits in financial protocol execution
+Spanish translation:    • Apoyar al CFO en la elaboración de resúmenes fiscales mensuales y anuales, informes ejecutivos y planes estratégicos
+   • Guiar a nuevos reclutas en la ejecución de protocolos financieros
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Accuracy/Mistranslation - "Apoyar"
+Minor: Accuracy/Mistranslation - "Guiar "
+Neutral: No-error
+
+Example_26:
+English source: The candidate achieved 94% and 91% graduation rates through technology curriculum development in academic settings. While different from corporate environment, demonstrates ability to design effective technical learning paths and measure outcomes.
+Spanish translation: El candidato logró tasas de graduación del 94% y 91% mediante el desarrollo de planes de estudio tecnológicos en entornos académicos. Aunque diferente al entorno corporativo, demuestra capacidad para diseñar rutas de aprendizaje técnico efectivas y medir resultados.
+
+MQM annotations:
+Critical: No-error
+Major: Accuracy/Mistranslation - "Aunque diferente al entorno corporativo"
+Minor: Locale convention/Entity format - "94% y 91%"
+Neutral: No-error
+
+Example_27:
+English source: • Previously:
+   - VP, Investment Strategy, Asia (Revenue of $110MM)
+   - VP, Global Client Management (Revenue of $35MM)
+Spanish translation: • Anteriormente:
+   - VP, Estrategia de Inversiones, Asia (Ingresos de $110MM)
+   - VP, Gestión Global de Clientes (Ingresos de $35MM)
+
+MQM annotations:
+Critical: Terminology/Wrong term - "$110MM)
+$35MM)"
+Major: No-error
+Minor: Linguistic conventions/Punctuation - "VP, Estrategia"
+Neutral: No-error
+
+Example_28:
+English source: * Develop comprehensive project plans, timelines, and resource estimations.  
+* Manage team operations, optimize workflow, and ensure project tasks and milestones are met.  
+* Handle daily project management duties, maintaining clear communication and prioritizing tasks.  
+* Utilize expertise in data visualization/business intelligence tools (Power BI/Tableau) for impactful analysis.  
+* Lead workshops with client stakeholders to brainstorm solutions to business challenges.  
+Spanish translation: * Desarrollar planes de proyecto completos, cronogramas y estimaciones de recursos.
+* Gestionar las operaciones del equipo, optimizar el flujo de trabajo y asegurar el cumplimiento de las tareas y hitos del proyecto.
+* Manejar las tareas diarias de gestión de proyectos, manteniendo una comunicación clara y priorizando actividades.
+* Utilizar experiencia en herramientas de visualización de datos/inteligencia empresarial (Power BI/Tableau) para análisis impactantes.
+* Liderar talleres con las partes interesadas del cliente para idear soluciones a desafíos empresariales.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Spelling - "y hitos"
+Neutral: No-error
+
+Example_29:
+English source: Past experience in retail (Convenience Store Chain) and food service (Fast Food Chain, Quick Service Restaurant) typically involves shift work and non-standard hours. These roles often require evening and flexible scheduling, suggesting ability to adapt to the required 3:30 PM to Midnight shift.
+Spanish translation: La experiencia previa en el comercio minorista (cadena de tiendas de conveniencia) y en el servicio de alimentos (cadena de comida rápida, restaurante de servicio rápido) generalmente implica trabajo por turnos y horarios no estándar. Estos roles a menudo requieren trabajo en la tarde y horarios flexibles, lo que sugiere la capacidad para adaptarse al turno requerido de 3:30 PM a medianoche.
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Locale convention/Entity format - "3:30 PM"
+Neutral: No-error
+
+Example_30:
+English source: Eligible to work in the US for any employer
+Spanish translation: Elegible para trabajar en los EE.UU. para cualquier empleador
+
+MQM annotations:
+Critical: No-error
+Major: No-error
+Minor: Linguistic conventions/Spelling - " EE.UU. "
+Neutral: No-error
+
+Example_31:
+English source: Job Summary: The Junior Credit Specialist plays a pivotal role in ensuring efficient cash collection by actively monitoring client accounts and collaborating with customers to uphold financial agreements.
+Spanish translation: Resumen del puesto: El Especialista en Crédito Junior desempeña un papel fundamental para garantizar una cobranza eficiente mediante el monitoreo activo de las cuentas de los clientes y la colaboración con ellos para mantener los acuerdos financieros.
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "El Especialista"
+Minor: No-error
+Neutral: No-error
+
+Example_32:
+English source: * Motivated with a positive approach to meet deadlines in high-pressure environments.  
+* Attention to detail with quick adaptability.  
+* Experience in client relations within the CPGR industry.
+Spanish translation: * Motivado con un enfoque positivo para cumplir plazos en entornos de alta presión.
+* Atención al detalle con rápida capacidad de adaptación.
+* Experiencia en relaciones con clientes dentro de la industria CPGR.
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "Motivado"
+Minor: No-error
+Neutral: No-error
+
+Example_33:
+English source: Job Summary: We are seeking a dedicated Administrative Coordinator for our evening shift from 3:30 PM to Midnight, Monday through Friday, with occasional flexibility required. This entry-level role involves supporting our Nursing Management team by scheduling meetings, organizing RN schedules, managing inventory, and ordering supplies. The position plays a crucial part in the smooth operation of our non-clinical support to a clinical team.
+Spanish translation: Resumen del Puesto: Estamos buscando un Coordinador Administrativo dedicado para nuestro turno vespertino de 3:30 PM a medianoche, de lunes a viernes, con flexibilidad ocasional requerida. Este puesto de nivel inicial implica apoyar a nuestro equipo de Gestión de Enfermería programando reuniones, organizando los horarios de las enfermeras registradas (RN), manejando inventarios y realizando pedidos de suministros. La posición juega un papel crucial en el buen funcionamiento de nuestro soporte no clínico para un equipo clínico.
+
+MQM annotations:
+Critical: No-error
+Major: Style/Gender inclusive - "un Coordinador Administrativo dedicado"
+Minor: No-error
+Neutral: No-error

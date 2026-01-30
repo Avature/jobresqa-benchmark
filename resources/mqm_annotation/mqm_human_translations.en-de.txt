@@ -1,0 +1,154 @@
+Example_1:
+English source: • Emotion Detection Systems have extensive applications. In healthcare, they can analyze emotional responses for therapeutic insights. In customer experience, they provide brands with understanding consumer feedback, enhancing marketing strategies. In entertainment, they enrich user engagement in applications like games and virtual reality.
+German translation: • Emotions­erkennungssysteme finden umfangreiche Anwendungen. Im Gesundheitswesen können sie emotionale Reaktionen für therapeutische Einsichten analysieren. Im Bereich Kundenerfahrung bieten sie Unternehmen ein tieferes Verständnis für Kundenfeedback und verbessern Marketingstrategien. In der Unterhaltung steigern sie das Nutzerengagement in Anwendungen wie Spielen und virtueller Realität.
+
+
+Example_2:
+English source: - Evaluate and restore functionality of computer hardware systems
+- Maintain accurate records of inventory and part usage
+German translation: - Bewertung und Wiederherstellung der Funktionalität von Computerhardware
+- Führung genauer Aufzeichnungen über Bestände und Teileverwendung
+
+
+Example_3:
+English source: - Spanish (Fluent), French (Conversational)
+German translation: - Spanisch (fließend), Französisch (konversationssicher)
+
+
+Example_4:
+English source: 04/2014 - 05/2014 Fast Food Chain
+Front Line Associate
+- Ensured efficient transaction handling and supported team in meeting service speed goals.
+German translation: 04/2014 - 05/2014 Fast-Food-Kette
+Servicemitarbeiter
+- Sicherstellung effizienter Transaktionsabwicklung und Unterstützung des Teams bei der Erreichung von Servicegeschwindigkeitszielen.
+
+
+Example_5:
+English source: Account Manager                                                                           09/2002 - 07/2007
+[COMPANY]                                                                                      [CITY], [COUNTRY]
+   • Directed financial processes, closing periods, and financial reporting
+   • Reconciled transaction records and managed payment processing
+   • Oversaw cash flow optimization practices
+German translation: Account Manager                                                                           09/2002 - 07/2007[COMPANY]                                                                                     [CITY], [COUNTRY]   • Leitung der Finanzprozesse, Periodenabschlüsse und Finanzberichterstattung   • Abstimmung der Transaktionsaufzeichnungen und Verwaltung der Zahlungsabwicklung   • Überwachung der Optimierung des Cashflows
+
+
+Example_6:
+English source: Acquainted with procurement processes of SYSTEMS and SOFTWARE solutions.
+Proficient in logistics troubleshooting and procedural refinements.
+Cargo management skills for securing and handling freight.
+German translation: Vertraut mit Beschaffungsprozessen für SYSTEM- und SOFTWARELÖSUNGEN.
+Versiert in Logistik-Fehlerbehebung und Verfahrensoptimierung.
+Fähigkeiten in Frachthandling und -sicherung.
+
+
+Example_7:
+English source: Audit Clerk Duties - Familiar
+June 2021
+Identifying errors in fiscal data and optimizing guest room assignments.
+Performance: Familiar
+German translation: Aufgaben im Rechnungsprüfungswesen – Grundkenntnisse
+Juni 2021
+Erkennung von Fehlern in steuerlichen Daten und Optimierung der Zimmerzuteilung.
+Leistung: Grundkenntnisse
+
+
+Example_8:
+English source: Based on the candidate's skills on management techniques, how well-positioned are they to facilitate change management processes?
+German translation: Basierend auf den Fähigkeiten des/der Kandidaten/-in in Managementtechniken, wie gut ist er/sie aufgestellt, um Veränderungsmanagementprozesse zu erleichtern?
+
+
+Example_9:
+English source: Based on their Technical Support Volunteer work, how prepared is the candidate for diverse user interactions?
+German translation: Basierend auf seiner Tätigkeit als technischer Support-Volontär, wie gut ist der/die Kandidat/-in auf vielfältige Benutzerinteraktionen vorbereitet?
+
+
+Example_10:
+English source: Does the degree indicate familiarity with the industry related to the job position?
+German translation: Deutet der Abschluss auf eine Vertrautheit mit der für die Stellenposition relevanten Branche hin?
+
+
+Example_11:
+English source: Education
+• International Investment Certification
+• Diploma in Capital Markets
+• Completed CFA Level 1 Examination
+German translation: Ausbildung
+• Internationale Investment-Zertifizierung
+• Zertifikat in Kapitalmärkten
+• Erfolgreicher Abschluss der CFA-Level-1-Prüfung
+
+
+Example_12:
+English source: High School Diploma in General Academics
+[SCHOOL]
+August 1994 to May 1998
+German translation: High School-Abschluss in Allgemeinbildenden Wissenschaften
+[SCHOOL]
+August 1994 bis Mai 1998
+
+
+Example_13:
+English source: Is the candidate's competency in restaurant management systems related to any aspect of the job position?
+German translation: Ist die Kompetenz des/der Kandidaten/-in in Restaurantmanagementsystemen relevant für irgendeinen Aspekt der Stellenbeschreibung?
+
+
+Example_14:
+English source: Job Title
+Compliance Administrator Coordinator
+German translation: Berufsbezeichnung
+Compliance-Administrator/-in
+
+
+Example_15:
+English source: Since January 2015, the candidate works as a Hospitality Specialist at Mediterranean Bistro on a seasonal basis in [STATE].
+German translation: Seit Januar 2015 arbeitet der/die Kandidat/-in auf saisonaler Basis als Spezialist/-in im Gastgewerbe im Mediterranean Bistro in [STATE].
+
+
+Example_16:
+English source: Skills
+• Tax Preparation
+• Retail Management
+• Client Relations
+German translation: Fähigkeiten
+• Steuererklärungsvorbereitung
+• Einzelhandelsmanagement
+• Kundenbeziehungen
+
+
+Example_17:
+English source: The applicant describes themselves as "adaptable and quick to learn" with prior experience as a Junior Financial Clerk and supporting leadership roles, suggesting they could apply their extensive experience to a more junior position despite their senior-level background.
+German translation: Der/die Bewerber/-in beschreibt sich selbst als "anpassungsfähig und lernbereit" mit vorheriger Erfahrung als Junior-Finanzangestellter/-in und unterstützenden Führungsaufgaben, was darauf hindeutet, dass er/sie trotz seines erfahrungsreichen Hintergrunds im Senior-Level seine umfangreiche Erfahrung auch in einer Junior-Position einbringen könnte.
+
+
+Example_18:
+English source: The candidate has experience delivering "high-quality dining experience to patrons" in a restaurant setting, but the resume lacks specific mention of compliance standards knowledge or regulatory familiarity in the food service industry.
+German translation: Der/die Kandidat/-in hat Erfahrung darin, ein "Hochwertiges gastronomisches Erlebnis für Gäste" in einem Restaurantumfeld zu bieten, jedoch fehlt im Lebenslauf eine spezifische Erwähnung von Kenntnissen zu Compliance-Standards oder regulatorischen Anforderungen in der Lebensmittelservicebranche.
+
+
+Example_19:
+English source: Though the applicant has project management and quality assurance expertise across various industries, there's no indication of healthcare sector experience or scheduling system implementation that would directly transfer to supporting the workflow integration required in this position.
+German translation: Obwohl der/die Bewerber/-in über Projektmanagement- und Qualitätssicherungsexpertise in verschiedenen Branchen verfügt, gibt es keinen Hinweis auf Erfahrungen im Gesundheitswesen oder der Implementierung von Planungssystemen, die direkt auf die Unterstützung der für diese Position erforderlichen Workflow-Integration übertragbar wären.
+
+
+Example_20:
+English source: txt
+Job Title: Technical Support Specialist
+German translation: Stellenbezeichnung: Technischer/-e Support-Spezialist/-in
+
+
+Example_21:
+English source: Volunteer Experience
+• Financial Literary Instructor at Community Outreach Programs
+German translation: Ehrenamtliches Engagement
+• Finanzkompetenztrainer bei gemeinnützigen Outreach-Programmen
+
+
+Example_22:
+English source: What value could the candidate's experience across different service environments bring to home furnishing customer support?
+German translation: Welchen Wert könnte die Erfahrung des/der Kandidaten/-in in verschiedenen Serviceumgebungen für den Kundensupport im Bereich Möbel und Einrichtung bringen?
+
+
+Example_23:
+English source: While they have relevant title experience, it's not in healthcare setting which is preferred.
+German translation: Obwohl er relevante Erfahrung im jeweiligen Tätigkeitsbereich habt, ist diese nicht im Gesundheitswesen, was bevorzugt wird.
