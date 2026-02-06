@@ -99,6 +99,23 @@ python scripts/run_qa.py
 - `mqm_human_translations.{lang_pair}.txt` - Human translation examples
 - `mqm_human_errors.{lang_pair}.txt` - Annotated errors
 
+## Citation
+This work is available at arXiv as a preprint with the title [JobResQA: A Benchmark for LLM Machine Reading Comprehension on Multilingual Résumés and Job Descriptions](https://arxiv.org/abs/2601.23183).
+
+If you use this benchmark, please cite the following paper:
+
+```bibtex
+@misc{carrino2026jobresqabenchmarkllmmachine,
+      title={JobResQA: A Benchmark for LLM Machine Reading Comprehension on Multilingual R\'esum\'es and JDs}, 
+      author={Casimiro Pio Carrino and Paula Estrella and Rabih Zbib and Carlos Escolano and José A. R. Fonollosa},
+      year={2026},
+      eprint={2601.23183},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2601.23183}, 
+}
+```
+
 ## 📄 License
 
 Licensed under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/legalcode.en). Copyright © 2025 Avature.
